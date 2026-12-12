@@ -1,0 +1,33 @@
+{
+  "name": "Ví — Ngân hàng số tối giản",
+  "short_name": "Ví Bank",
+  "description": "Ứng dụng ngân hàng số tối giản quản lý số dư ví, tích lũy sinh lời và chuyển khoản VietQR 24/7.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F7F6",
+  "theme_color": "#E2F7EE",
+  "lang": "vi",
+  "scope": "./",
+  "id": "./",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
